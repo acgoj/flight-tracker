@@ -1,5 +1,20 @@
 # Monitor de passagens Recife → Curitiba
 
+> ## ⏸️ Projeto desativado (dezembro/2026)
+>
+> A viagem monitorada era dezembro/2026 → janeiro/2027, então a coleta
+> automática foi desligada: o bloco `schedule` do workflow está comentado
+> em `.github/workflows/track-prices.yml`. Nada mais roda sozinho.
+>
+> O que continua no ar: o histórico em `data/history.json` (11.931
+> amostras, de 19/08 a 01/12/2026) e o dashboard publicado via GitHub
+> Pages, ambos apenas para consulta.
+>
+> **Para reativar numa próxima viagem:** descomente o bloco `schedule` no
+> workflow e ajuste `departureWindow` / `returnWindow` / `defaultPair` em
+> `src/config.js`. Convém também revisar `pointsPurchaseCostPer1000`, que
+> muda com frequência.
+
 Sistema para acompanhar o preço de passagens aéreas Recife (REC) ↔ Curitiba
 (CWB) no fim de ano (ida no fim de dezembro, volta no início de janeiro),
 comparando **Azul, GOL e LATAM** tanto em **dinheiro** quanto em **pontos /

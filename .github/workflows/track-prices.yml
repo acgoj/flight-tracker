@@ -1,10 +1,17 @@
 name: Monitorar precos Recife-Curitiba
 
 on:
-  schedule:
-    # 09:00 e 21:00 no horario de Brasilia (UTC-3) -> 12:00 e 00:00 UTC
-    - cron: '0 12 * * *'
-    - cron: '0 0 * * *'
+  # PROJETO DESATIVADO (dez/2026): a viagem monitorada era de dezembro/2026
+  # a janeiro/2027, entao a coleta automatica foi desligada. O historico
+  # continua em data/history.json e o dashboard em docs/index.html.
+  #
+  # Para reativar: descomente o bloco `schedule` abaixo e ajuste as janelas
+  # de datas em src/config.js para a nova viagem.
+  #
+  # schedule:
+  #   # 09:00 e 21:00 no horario de Brasilia (UTC-3) -> 12:00 e 00:00 UTC
+  #   - cron: '0 12 * * *'
+  #   - cron: '0 0 * * *'
   workflow_dispatch:
     inputs:
       quick:
